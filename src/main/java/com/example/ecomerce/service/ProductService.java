@@ -14,9 +14,11 @@ import com.example.ecomerce.repository.ProductRepository;
 public class ProductService {
 
     private final ProductRepository productRepository;
+    private final ProductHashService productHashService;
 
-    public ProductService(ProductRepository productRepository) {
+    public ProductService(ProductRepository productRepository, ProductHashService productHashService) {
         this.productRepository = productRepository;
+        this.productHashService = productHashService;
     }
 
     public Product createProduct(Product product) {

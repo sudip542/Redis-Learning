@@ -12,7 +12,6 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.example.ecomerce.entity.Product;
-import com.example.ecomerce.service.ProductHashService;
 import com.example.ecomerce.service.ProductService;
 import com.example.ecomerce.service.ProductViewService;
 
@@ -22,12 +21,10 @@ public class ProductController {
 
     private final ProductService productService;
     private final ProductViewService productViewService;
-    public final ProductHashService productHashService;
 
-    public ProductController(ProductService productService,ProductViewService productViewService, ProductHashService productHashService) {
+    public ProductController(ProductService productService,ProductViewService productViewService) {
         this.productService = productService;
         this.productViewService = productViewService;
-        this.productHashService = productHashService;
     }
 
     @PostMapping
